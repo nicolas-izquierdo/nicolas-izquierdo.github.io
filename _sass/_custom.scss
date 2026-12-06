@@ -148,8 +148,8 @@ h1.post-title {
 // the text frame — mirrors the sidebar sitting 1cm outside the left edge.
 .about-flex .profile {
   flex: 0 0 auto;
-  width: 30.06%; // 32.5% × 0.925
-  max-width: 272px; // 294px × 0.925
+  width: 27.05%; // 32.5% × 0.925 × 0.9
+  max-width: 245px; // 294px × 0.925 × 0.9
   margin: 0 -1.7cm 0 0;
 
   figure {
@@ -171,8 +171,8 @@ h1.post-title {
 
   .about-flex .profile {
     align-self: center;
-    width: 38%;
-    max-width: 140px;
+    width: 34.2%; // 38% × 0.9
+    max-width: 126px; // 140px × 0.9
     margin-right: 0; // no room to overhang on phones
   }
 }
